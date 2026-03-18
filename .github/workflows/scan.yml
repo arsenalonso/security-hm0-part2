@@ -8,7 +8,7 @@ on:
         docker_image:
           description: 'The Docker image to scan'
           required: true
-          default: 'appsecco/dvna:sqlite'
+          default: 'bkimminich/juice-shop:latest'
 
 # env:
 #   REGISTRY: ghcr.io
